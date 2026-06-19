@@ -1,0 +1,23 @@
+{
+  "name": "meting-api",
+  "version": "1.0.0",
+  "description": "Meting API with Vercel Web Analytics",
+  "main": "index.php",
+  "scripts": {
+    "build": "echo 'PHP project - no build needed'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Wang-Anyi/MetingAPI"
+  },
+  "keywords": [
+    "meting",
+    "api",
+    "music"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
